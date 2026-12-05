@@ -1,0 +1,19 @@
+{
+  "name": "StickFront: Tactical Warfare",
+  "short_name": "StickFront",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#16232f",
+  "theme_color": "#16232f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
